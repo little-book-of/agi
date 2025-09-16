@@ -1,0 +1,261 @@
+## Contents 
+
+#### Volume I — First Principles of AGI
+
+1. What problem is AGI solving? (goals, constraints, desiderata)
+2. Defining intelligence: performance, generality, and sample-efficiency
+3. Agents and environments: perception→cognition→action loops
+4. Representation: symbols, vectors, programs, and distributions
+5. Bounded rationality and computational limits
+6. Learning vs. reasoning: complementary strengths
+7. Uncertainty and decision-making under risk/ambiguity
+8. Evaluation: capability, safety, reliability, and utility
+9. Research methodology: ablation, causal inference, and replication
+10. Roadmaps: stages from narrow AI to general agents
+
+#### Volume II — Mathematical Foundations
+
+11. Probability and random variables
+12. Statistical inference and estimation theory
+13. Information theory and coding
+14. Linear algebra for high-dimensional learning
+15. Optimization: convex, non-convex, and variational methods
+16. Numerical methods and stability
+17. Graphs, combinatorics, and structured prediction
+18. Logic (propositional, first-order, modal)
+19. Game theory and decision theory
+20. Control theory and dynamical systems
+
+#### Volume III — Computation & Formal Models
+
+21. Computability and Church-Turing thesis
+22. Complexity classes and resource bounds
+23. Algorithms and data structures for AI systems
+24. Program synthesis and verification basics
+25. Lambda calculus, types, and category-theoretic glimpses
+26. Constraint satisfaction and SAT/SMT
+27. Probabilistic programming
+28. Differentiable programming and automatic differentiation
+29. Neuro-symbolic formalisms
+30. Foundations of learning theory (PAC, VC, generalization)
+
+#### Volume IV — World Models & Representation Learning
+
+31. Latent variable models and autoencoders
+32. Self-supervised objectives and predictive learning
+33. Object-centric and compositional representations
+34. Temporal models: state-space, sequence, and memory
+35. Spatial, geometric, and 3D representations
+36. Causality: interventions, counterfactuals, discovery
+37. Uncertainty representations: Bayesian, ensembles, diffusion
+38. Discrete structures: programs, graphs, and logic
+39. Multiscale and hierarchical abstractions
+40. World-model evaluation and probing
+
+#### Volume V — Learning Paradigms
+
+41. Supervised learning: losses, calibration, and uncertainty
+42. Unsupervised and generative modeling
+43. Self-supervised and contrastive learning
+44. Reinforcement learning: value/policy/actor-critic
+45. Imitation and inverse reinforcement learning
+46. Multi-task and transfer learning
+47. Continual and lifelong learning
+48. Meta-learning and fast adaptation
+49. Curriculum learning and automated task generation
+50. Robustness, OOD generalization, and distribution shift
+
+#### Volume VI — Reasoning & Planning
+
+51. Deduction, induction, and abduction
+52. Search algorithms and heuristics
+53. Probabilistic reasoning and graphical models
+54. Commonsense reasoning and knowledge gaps
+55. Temporal, spatial, and relational reasoning
+56. Causal reasoning for prediction and control
+57. Theorem proving and program synthesis for reasoning
+58. Tool-augmented reasoning (solvers, calculators, code)
+59. Hierarchical and model-based planning
+60. Integrated learn-to-plan agents
+
+#### Volume VII — Perception & Multimodality
+
+61. Vision: recognition, detection, segmentation
+62. Language understanding and generation
+63. Speech and audio processing
+64. Tactile, proprioceptive, and other sensors
+65. Multimodal fusion and alignment
+66. Grounding and symbol emergence
+67. Cross-modal retrieval and translation
+68. Generative perception (diffusion, autoregressive, flow)
+69. Uncertainty, calibration, and active perception
+70. Perception-action loops and closed-loop evaluation
+
+#### Volume VIII — Memory, Knowledge & Retrieval
+
+71. Working memory and attention mechanisms
+72. Episodic memory and experience replay
+73. Semantic memory and knowledge bases
+74. Retrieval-augmented generation (RAG) architectures
+75. Vector search, indexing, and memory scaling
+76. Knowledge graphs and reasoning over KGs
+77. Truth maintenance, provenance, and source quality
+78. Memory consolidation and long-term retention
+79. Personalization, profiles, and preference learning
+80. Privacy, security, and memory safety
+
+#### Volume IX — Action, Control & Robotics
+
+81. Kinematics, dynamics, and simulators
+82. Classical control (PID/LQR/MPC) revisited for learning
+83. Model-based RL and optimal control
+84. Model-free RL for manipulation and locomotion
+85. Navigation and mapping (SLAM)
+86. Dexterous manipulation and contact-rich skills
+87. Sim2real transfer and domain randomization
+88. Safety, fail-safes, and monitors in embodied agents
+89. Human-robot interaction and shared autonomy
+90. Embodied evaluation protocols and benchmarks
+
+#### Volume X — Language, Communication & Tool Use
+
+91. Sequence models and transformers
+92. Discourse, pragmatics, and long-context tracking
+93. Instruction following and alignment for language
+94. Tool APIs and external system integration
+95. Code generation, repair, and program induction
+96. Dialogue management and multi-turn planning
+97. Grounded language: language↔perception↔action
+98. Multilinguality and cross-lingual transfer
+99. Speech synthesis/recognition and conversational UX
+100. Knowledge editing and controlled generation
+
+#### Volume XI — Social & Multi-Agent Intelligence
+
+101. Multi-agent RL and self-play
+102. Communication protocols and emergent language
+103. Cooperation, coordination, and teamwork
+104. Competition, deception, and adversarial training
+105. Norms, conventions, and institution design
+106. Mechanism design and markets for agents
+107. Swarm intelligence and collective behavior
+108. Coalition formation and negotiation
+109. Security, red-teaming, and adversarial robustness
+110. Societal modeling with agent populations
+
+#### Volume XII — Metacognition & Self-Improvement
+
+111. Uncertainty estimation and calibration
+112. Self-reflection, critique, and self-revision
+113. Exploration, curiosity, and intrinsic motivation
+114. Hypothesis generation and scientific reasoning
+115. Automated curriculum and goal discovery
+116. Model editing, steering, and tool-use for self-fixing
+117. Debugging, self-repair, and resilience
+118. Confidence, abstention, and selective prediction
+119. Learning-to-learn pipelines in practice
+120. Autonomous research agents and discovery engines
+
+#### Volume XIII — Safety, Alignment & Ethics
+
+121. Threat models and risk taxonomies
+122. Specification gaming and goal misgeneralization
+123. Preference learning and reward modeling
+124. Constitutional and rule-based alignment
+125. Interpretability and mechanistic analysis
+126. Robustness, red-teaming, and evaluations
+127. Harms, bias, fairness, and inclusivity
+128. Privacy, security, and abuse prevention
+129. Governance, auditing, and compliance
+130. Alignment at scale and post-deployment monitoring
+
+#### Volume XIV — Data, Simulation & Knowledge Curation
+
+131. Data sourcing, licensing, and provenance
+132. Cleaning, deduplication, and data quality
+133. Synthetic data and simulation platforms
+134. Active learning and data valuation
+135. Dataset governance and continual refresh
+136. Scenario generation and stress testing
+137. Knowledge ingestion pipelines
+138. Sensitive data handling and differential privacy
+139. Benchmark dataset design and maintenance
+140. Open data ecosystems and data markets
+
+#### Volume XV — Systems, Scaling & Efficiency
+
+141. Distributed training architectures
+142. Model/sequence parallelism and memory sharding
+143. Data pipelines, orchestration, and lineage
+144. Inference serving, batching, and caching
+145. Retrieval infra and memory at production scale
+146. Compression: pruning, quantization, distillation
+147. Cost, latency, and energy optimization
+148. Observability, tracing, and telemetry
+149. Reliability, fault tolerance, and rollback
+150. Hardware roadmaps and heterogeneous accelerators
+
+#### Volume XVI — Neuroscience & Cognitive Science Inspirations
+
+151. Learning rules: Hebbian, error-backprop, predictive coding
+152. Attention and working memory mechanisms
+153. Hippocampal indexing and episodic memory
+154. Basal ganglia and action selection
+155. Cortical hierarchies and sensory processing
+156. Neuromodulation (dopamine, serotonin, acetylcholine)
+157. Developmental learning and curriculum in infants
+158. Cognitive biases and heuristics
+159. Consciousness theories and reportability
+160. Mapping brains to algorithms (opportunities & limits)
+
+#### Volume XVII — Human-AGI Interaction & Productization
+
+161. UX for agentic systems and copilots
+162. Prompting, instruction design, and guardrails
+163. Personalization, memory, and profiles
+164. Orchestrating tools and workflows end-to-end
+165. Domain copilots (coding, data, science, medicine, law)
+166. Creativity support and co-design methods
+167. Explainability UX and user trust
+168. Accessibility, localization, and inclusivity
+169. Deployment case studies and postmortems
+170. Product metrics and success criteria
+
+#### Volume XVIII — Economics, Law & Society
+
+171. Labor markets, productivity, and growth
+172. Inequality, redistribution, and social safety nets
+173. IP, copyright, and data rights
+174. Liability, product safety, and accountability
+175. Standards, regulation, and international coordination
+176. Education, upskilling, and lifelong learning
+177. Media ecosystems and information integrity
+178. Geopolitics and strategic stability
+179. Environmental footprint and sustainability
+180. Forecasting, scenarios, and preparedness
+
+#### Volume XIX — Open Problems & Research Frontiers
+
+181. Sample efficiency and data-limited regimes
+182. Robust generalization and non-stationarity
+183. Causal discovery and controllable generation
+184. Long-horizon credit assignment and planning
+185. Grounding, understanding, and meaning
+186. Interpretability that scales with capability
+187. Value alignment under pluralism and uncertainty
+188. Safe autonomy and off-switch problems
+189. Scientific discovery agents and theorem proving
+190. Milestones, benchmarks, and proof-of-AGI criteria
+
+#### Volume XX — Blueprints, Patterns & Reference Designs
+
+191. Minimal general agent blueprint (sense-think-act)
+192. ReAct-style planning-and-tool-use loop
+193. Retrieval-augmented, memory-centric agents
+194. Model-based RL + world-model agents
+195. Neuro-symbolic hybrid pipelines
+196. Multi-agent systems for coordination and debate
+197. Robotics stack: perception→planning→control
+198. Evaluation harnesses and safety gates
+199. Operations playbooks and incident response
+200. End-to-end case study: from blank slate to deployed AGI assistant
